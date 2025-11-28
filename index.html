@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Datos de Transferencia</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+        text-align: center;
+    }
+    #btnCopiar {
+        background-color: #4CAF50;
+        color: white;
+        border: none;
+        padding: 15px 20px;
+        font-size: 18px;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+    #btnCopiar:hover {
+        background-color: #45a049;
+    }
+</style>
+</head>
+<body>
+
+<h2>Datos de Transferencia</h2>
+
+<textarea id="datos" style="width: 90%; height: 180px; font-size: 16px;">
+Banco: Tenpo
+Tipo cuenta: Cuenta vista
+Número de cuenta: 111118800823
+Nombre: Maria Maria Maria Maria
+Rut: 188008233
+</textarea>
+
+<br><br>
+
+<button id="btnCopiar" onclick="copiar()">COPIAR DATOS</button>
+
+<script>
+function copiar() {
+    const textarea = document.getElementById("datos");
+    textarea.select();
+    document.execCommand("copy");
+    alert("Datos copiados al portapapeles ✔");
+}
+</script>
+
+</body>
+</html>
